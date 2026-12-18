@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" fill="none">
+  <defs>
+    <linearGradient id="hillLeft" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#F5F3FF" stop-opacity="0.05" />
+    </linearGradient>
+    <linearGradient id="hillRight" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#EDE9FE" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="skylineGrad" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#EDE9FE" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="groundGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.58" />
+    </linearGradient>
+    <linearGradient id="treeGrad" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#C4B5FD" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.82" />
+    </linearGradient>
+    <linearGradient id="planeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A78BFA" />
+      <stop offset="100%" stop-color="#6D28D9" />
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Background Arches / Hills -->
+  <path d="M20 310 C80 110, 260 110, 340 310 Z" fill="url(#hillLeft)" />
+  <path d="M510 310 C600 95, 740 70, 800 100 L800 310 Z" fill="url(#hillRight)" />
+
+  <!-- City Skyline Silhouette -->
+  <path
+    d="M40 305 V255 H75 V230 H102 V250 H116 V190 H126 V165 H132 V148 L136 135 L140 148 V165 H146 V190 H160 V222 H184 V240 H198 V198 H212 V170 H232 V198 H244 V145 H262 V145 V225 H276 V206 H298 V238 H318 V215 H342 V246 H364 V212 H390 V234 H414 V200 H442 V226 H462 V204 H494 V238 H514 V196 H520 V176 L524 162 L528 176 V196 H538 V232 H562 V214 H594 V242 H618 V218 H646 V246 H670 V222 H702 V245 H732 V228 H764 V305 Z"
+    fill="url(#skylineGrad)"
+  />
+
+  <!-- Foreground Rolling Ground -->
+  <path d="M0 296 Q200 264 420 290 T800 282 L800 340 L0 340 Z" fill="url(#groundGrad)" />
+  <path d="M140 304 Q290 256 490 294 L490 340 L140 340 Z" fill="#C4B5FD" fill-opacity="0.35" />
+
+  <!-- Left Tree & Bush -->
+  <g transform="translate(74, 218)">
+    <ellipse cx="0" cy="24" rx="28" ry="30" fill="url(#treeGrad)" opacity="0.88" />
+    <ellipse cx="-16" cy="30" rx="16" ry="18" fill="#A78BFA" opacity="0.7" />
+    <ellipse cx="16" cy="32" rx="15" ry="17" fill="#C4B5FD" opacity="0.75" />
+    <rect x="-2" y="42" width="4" height="42" rx="2" fill="#7C3AED" opacity="0.55" />
+    <path d="M0 54 L-10 42 M0 50 L10 40" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+  </g>
+  <ellipse cx="122" cy="288" rx="18" ry="14" fill="url(#treeGrad)" opacity="0.82" />
+  <ellipse cx="136" cy="292" rx="12" ry="10" fill="#A78BFA" opacity="0.72" />
+
+  <!-- Center Bush -->
+  <ellipse cx="410" cy="285" rx="18" ry="16" fill="url(#treeGrad)" opacity="0.82" />
+  <ellipse cx="424" cy="290" rx="11" ry="11" fill="#A78BFA" opacity="0.7" />
+
+  <!-- Right Tree & Bush -->
+  <g transform="translate(708, 224)">
+    <ellipse cx="0" cy="22" rx="26" ry="28" fill="url(#treeGrad)" opacity="0.88" />
+    <ellipse cx="-14" cy="28" rx="15" ry="17" fill="#A78BFA" opacity="0.72" />
+    <ellipse cx="14" cy="30" rx="14" ry="16" fill="#C4B5FD" opacity="0.78" />
+    <rect x="-2" y="40" width="4" height="40" rx="2" fill="#7C3AED" opacity="0.55" />
+    <path d="M0 52 L-9 40 M0 48 L9 38" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+  </g>
+  <ellipse cx="752" cy="290" rx="14" ry="11" fill="url(#treeGrad)" opacity="0.78" />
+
+  <!-- Dashed Flight Path -->
+  <path
+    d="M286 168 Q350 184 398 134 T522 104"
+    stroke="#A78BFA"
+    stroke-width="2.5"
+    stroke-linecap="round"
+    stroke-dasharray="6 8"
+    fill="none"
+    opacity="0.85"
+  />
+
+  <!-- Stylized Airplane -->
+  <g transform="translate(534, 62) rotate(-18)">
+    <!-- Fuselage -->
+    <path
+      d="M4 26 L78 14 C87 12.5 92 16 88 20 C84 24 72 28 56 30 L12 34 L2 28 Z"
+      fill="url(#planeGrad)"
+    />
+    <!-- Far Wing -->
+    <path d="M36 19 L22 4 L34 3 L54 17 Z" fill="#8B5CF6" opacity="0.9" />
+    <!-- Near Wing -->
+    <path d="M40 28 L34 52 L44 50 L56 26 Z" fill="#7C3AED" />
+    <!-- Tail Fin -->
+    <path d="M8 27 L0 12 L10 12 L18 25 Z" fill="#8B5CF6" />
+    <!-- Highlight Streak -->
+    <path d="M24 24 L74 16" stroke="#DDD6FE" stroke-width="1.5" stroke-linecap="round" opacity="0.85" />
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<svg width="240" height="190" viewBox="0 0 240 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGlow" x1="30" y1="20" x2="210" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F3EEFF"/>
+      <stop offset="1" stop-color="#EDE9FE" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="bellGrad" x1="88" y1="42" x2="152" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B6CE0"/>
+      <stop offset="1" stop-color="#6339A8"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="142" y1="42" x2="168" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FCD34D"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft backdrop circle -->
+  <circle cx="120" cy="96" r="76" fill="url(#bgGlow)"/>
+  <circle cx="120" cy="96" r="56" stroke="#DDD6FE" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+  <!-- Floating card accents -->
+  <rect x="34" y="64" width="38" height="24" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="45" cy="76" r="4" fill="#A78BFA"/>
+  <rect x="53" y="73" width="13" height="2.5" rx="1.25" fill="#D1D5DB"/>
+  <rect x="53" y="78" width="9" height="2.5" rx="1.25" fill="#E5E7EB"/>
+
+  <rect x="166" y="106" width="42" height="26" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="177" cy="119" r="4.5" fill="#34D399"/>
+  <rect x="186" y="116" width="15" height="2.5" rx="1.25" fill="#D1D5DB"/>
+  <rect x="186" y="121" width="10" height="2.5" rx="1.25" fill="#E5E7EB"/>
+
+  <!-- Sparkles -->
+  <path d="M62 42L64.5 47.5L70 50L64.5 52.5L62 58L59.5 52.5L54 50L59.5 47.5L62 42Z" fill="#C4B5FD"/>
+  <circle cx="182" cy="54" r="3.5" fill="#DDD6FE"/>
+  <circle cx="52" cy="132" r="3" fill="#FDE68A"/>
+
+  <!-- Bell handle -->
+  <circle cx="120" cy="43" r="6" fill="#6339A8"/>
+
+  <!-- Bell body -->
+  <path d="M120 47C100.118 47 84 63.118 84 83V103.5L75.4 115.6C73.9 117.7 75.4 120.5 78 120.5H162C164.6 120.5 166.1 117.7 164.6 115.6L156 103.5V83C156 63.118 139.882 47 120 47Z" fill="url(#bellGrad)"/>
+
+  <!-- Bell highlight -->
+  <path d="M97 82C97 69.85 106.85 60 119 60" stroke="#DDD6FE" stroke-width="3.5" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Bell clapper -->
+  <path d="M108 124C109.5 130.3 114.3 135 120 135C125.7 135 130.5 130.3 132 124H108Z" fill="#5B21B6"/>
+
+  <!-- Checkmark badge (all caught up) -->
+  <circle cx="154" cy="56" r="14" fill="url(#badgeGrad)" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M148.5 56L152.3 59.8L160 52" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
